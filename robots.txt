@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jobbpofinanceiro.com.br/sitemap.xml
